@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane prefHeight="263.0" prefWidth="207.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.ug9.KalkulatorController">
+   <columnConstraints>
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="287.0" minWidth="10.0" prefWidth="20.0" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="497.0" minWidth="10.0" prefWidth="178.0" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="497.0" minWidth="5.0" prefWidth="19.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints maxHeight="94.0" minHeight="9.0" prefHeight="14.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="128.0" minHeight="10.0" prefHeight="70.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="268.0" minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="226.0" minHeight="0.0" prefHeight="40.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="226.0" minHeight="10.0" prefHeight="39.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="226.0" minHeight="10.0" prefHeight="45.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="226.0" minHeight="10.0" prefHeight="16.0" vgrow="SOMETIMES" />
+   </rowConstraints>
+   <children>
+      <TextField fx:id="txt" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+      <HBox prefHeight="73.0" prefWidth="175.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+         <children>
+            <Button fx:id="btn1" mnemonicParsing="false" onAction="#proses" text="1" />
+            <Button fx:id="btn2" mnemonicParsing="false" onAction="#proses" text="2">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btn3" mnemonicParsing="false" onAction="#proses" text="3">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btnPlus" mnemonicParsing="false" onAction="#proses" text="+">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btnClear" mnemonicParsing="false" onAction="#btnHapus" text="Clear">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="3">
+         <children>
+            <Button fx:id="btn4" mnemonicParsing="false" onAction="#proses" text="4" />
+            <Button fx:id="btn5" mnemonicParsing="false" onAction="#proses" text="5">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btn6" mnemonicParsing="false" onAction="#proses" text="6">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btnMinus" mnemonicParsing="false" onAction="#proses" prefHeight="25.0" prefWidth="25.0" text="-">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="4">
+         <children>
+            <Button fx:id="btn7" mnemonicParsing="false" onAction="#proses" text="7">
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin></Button>
+            <Button fx:id="btn8" mnemonicParsing="false" onAction="#proses" text="8">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btn9" mnemonicParsing="false" onAction="#proses" text="9">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btnKali" mnemonicParsing="false" onAction="#proses" prefHeight="25.0" prefWidth="25.0" text="*">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="5">
+         <children>
+            <Button fx:id="btn0" mnemonicParsing="false" onAction="#proses" text="0" />
+            <Button fx:id="btnTitik" mnemonicParsing="false" onAction="#proses" prefHeight="25.0" prefWidth="23.0" text=".">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btnSama" mnemonicParsing="false" onAction="#btnEquals" text="=">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin></Button>
+            <Button fx:id="btnBagi" mnemonicParsing="false" onAction="#proses" prefHeight="25.0" prefWidth="23.0" text="/">
+               <HBox.margin>
+                  <Insets left="9.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</GridPane>
